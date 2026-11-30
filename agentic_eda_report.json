@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "rows": 3,
+    "columns": [
+      "x"
+    ],
+    "dtypes": {
+      "x": "float64"
+    },
+    "missing": {
+      "x": 1
+    },
+    "numeric_summary": {
+      "x": {
+        "count": 2.0,
+        "mean": 1.5,
+        "std": 0.707,
+        "min": 1.0,
+        "25%": 1.25,
+        "50%": 1.5,
+        "75%": 1.75,
+        "max": 2.0
+      }
+    }
+  },
+  "plan": [
+    {
+      "question": "Which columns have missing values?",
+      "operation": "missing_counts"
+    },
+    {
+      "question": "Which numeric columns are most variable?",
+      "operation": "numeric_std"
+    },
+    {
+      "question": "Are duplicate rows present?",
+      "operation": "duplicates"
+    }
+  ],
+  "evidence": [
+    {
+      "question": "Which columns have missing values?",
+      "operation": "missing_counts",
+      "result": {
+        "x": 1
+      }
+    },
+    {
+      "question": "Which numeric columns are most variable?",
+      "operation": "numeric_std",
+      "result": {
+        "x": 0.707
+      }
+    },
+    {
+      "question": "Are duplicate rows present?",
+      "operation": "duplicates",
+      "result": {
+        "duplicate_rows": 0
+      }
+    }
+  ],
+  "review": "Human review required before causal claims or production decisions."
+}
