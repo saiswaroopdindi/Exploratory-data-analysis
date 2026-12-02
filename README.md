@@ -11,7 +11,7 @@ Both notebooks include an executable Python companion, deterministic fallback da
 
 ## Part 2
 
-- [Agentic EDA notebook](part2_agentic_eda.ipynb): profiler → planner → allow-listed executor → evidence reviewer. It writes `agentic_eda_report.json` and documents the analyst/user journey.
+- [Agentic EDA notebook](part2_agentic_eda.ipynb): a self-contained, Colab-ready 21-cell workflow using an Airbnb CSV or clearly labeled synthetic fallback. A profiler, data-dependent planner, registered analysis tools, executor, and evidence reviewer produce visualizations, quality recommendations, findings with caveats, and `agentic_eda_report.json`. This demonstrates a transparent rule-based agent pattern; it does not claim to call an external LLM or course tool.
 
 ## Run
 
