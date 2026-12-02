@@ -4,10 +4,10 @@ This repository contains a reproducible submission for both parts of the assignm
 
 ## Part 1
 
-- [NYC Airbnb tabular notebook](part1_airbnb_nyc.ipynb): EDA, cleaning, imputation, encoding, feature selection, KMeans clustering, Isolation Forest anomaly filtering, and regression model comparison.
-- [Household power time-series notebook](part1_household_power_timeseries.ipynb): timestamp parsing, resampling, missing-value treatment, trend/seasonality, lag and rolling features, time-aware split, anomaly filtering, and forecasting.
+- [NYC Airbnb tabular notebook](part1_airbnb_nyc.ipynb): a detailed, self-contained Colab workflow covering schema and missingness checks, multiple EDA plots, documented range rules, leakage-safe preprocessing, anomaly sensitivity, KMeans silhouette analysis, five-model comparison, residual plots, and permutation importance.
+- [Household power time-series notebook](part1_household_power_timeseries.ipynb): a detailed Colab workflow covering UCI-format loading, timestamp validation, hourly resampling, gap analysis, seasonality and STL decomposition, lag/rolling features, anomaly review, chronological holdout, seasonal-naive baseline, four forecasting models, and residual diagnostics.
 
-Both notebooks include an executable Python companion, deterministic fallback data, source-mode disclosure, and a clear explanation of what the coding agent generated versus what a human must validate.
+Both notebooks include deterministic fallback data and source-mode disclosure. Fallback results are for execution demonstrations only; use uploaded real datasets for assignment findings.
 
 ## Part 2
 
