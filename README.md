@@ -24,10 +24,11 @@ Open the notebooks in Colab or run them locally. They remain runnable without Ka
 
 ## YouTube walkthroughs and user journeys
 
-- [Tabular EDA, Airbnb cleaning, visualization, and modeling](https://www.youtube.com/results?search_query=Python+EDA+Airbnb+NYC+data+cleaning+visualization+machine+learning)
-- [Time-series EDA, lag features, and forecasting](https://www.youtube.com/results?search_query=Python+time+series+EDA+forecasting+lag+features+rolling+window)
-- [KMeans clustering and Isolation Forest anomalies](https://www.youtube.com/results?search_query=Python+KMeans+clustering+Isolation+Forest+anomaly+detection+tutorial)
-- [Agentic data analysis with Python](https://www.youtube.com/results?search_query=AI+agent+data+analysis+Python+EDA+PandasAI+tutorial)
+[Full assignment walkthrough](https://youtu.be/-Tw3Y88X5-w?si=0KQTK5d6m7_K1hXg)
+
+- [Part 1A — Airbnb tabular EDA](https://youtu.be/-Tw3Y88X5-w?si=0KQTK5d6m7_K1hXg&t=0)
+- [Part 1B — Time-series analysis (starts at 3:00)](https://youtu.be/-Tw3Y88X5-w?si=0KQTK5d6m7_K1hXg&t=180)
+- [Part 2 — Agentic EDA (starts at 5:40)](https://youtu.be/-Tw3Y88X5-w?si=0KQTK5d6m7_K1hXg&t=340)
 
 ### User journeys
 
